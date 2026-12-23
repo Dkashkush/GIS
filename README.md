@@ -1,0 +1,35 @@
+# Himalayan landslides: which risky slopes are moving now?
+
+Heavy monsoon rain sets off thousands of landslides in the Indian Himalayas. This project looks at the hills around Shimla and Solan in Himachal Pradesh. It will use machine learning to find risky slopes, radar data from the NISAR satellite to see which of them are moving, and building maps to see what lies below.
+
+The project is being built one step at a time. Each step is a notebook that explains its own code.
+
+| Step | What it does | Python skills | Status |
+|---|---|---|---|
+| [1. Open the landslides](step_1_open_the_landslides.ipynb) | Reads, measures and maps 3,176 landslides | Tables, filters, charts | Ready |
+| 2. Clean the data | Adds the landslides mapped in the field and tidies the labels | Text, functions, coordinates | Next |
+| 3. Measure the terrain | Works out slope and shape from elevation data | Grids, testing code | Planned |
+| 4. Add stable ground | Picks places without landslides to compare with | Loops, random samples | Planned |
+| 5. Train a model | Learns which slopes tend to fail | Machine learning | Planned |
+| 6. Test it honestly | Tries it on landslides it has never seen | Measuring accuracy | Planned |
+| 7. Add NISAR | Finds the risky slopes that are moving | Satellite radar data | Planned |
+| 8. Share it | Counts the buildings below and makes a web map | Web maps | Planned |
+
+## Run it
+
+**In your browser, with nothing to install:** open [Google Colab](https://colab.research.google.com), choose **File > Open notebook > GitHub**, enter `Dkashkush/GIS` and pick the step you want.
+
+**On your own computer:** run these two lines in a terminal, then open the notebook.
+
+```
+pip install geopandas matplotlib jupyterlab
+jupyter lab
+```
+
+## Data
+
+Landslides: Ali P. Yunus and Jiyadh Thanveer (2024), [doi.org/10.5281/zenodo.10492992](https://doi.org/10.5281/zenodo.10492992), CC BY 4.0. The notebooks download it for you.
+
+## This is a study, not a warning system
+
+Do not use it to decide whether a place is safe.
