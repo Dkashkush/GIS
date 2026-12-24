@@ -10,8 +10,8 @@ The project is being built one step at a time. Each step is a notebook that expl
 | [2. Clean the data](step_2_clean_the_data.ipynb) | Adds the landslides mapped in the field and tidies the labels | Text, functions, coordinates | Ready |
 | [3. Measure the terrain](step_3_measure_the_terrain.ipynb) | Builds and tests a slope tool, then reads the slope at each landslide | Grids, testing code | Ready |
 | [4. Compare with ordinary ground](step_4_compare_with_ordinary_ground.ipynb) | Finds what is special about landslide sites, and uncovers a bias in the satellite data | Loops, random samples | Ready |
-| 5. Train a model | Learns which slopes tend to fail | Machine learning | Next |
-| 6. Test it honestly | Tries it on landslides it has never seen | Measuring accuracy | Planned |
+| [5. Train a model](step_5_train_a_model.ipynb) | Trains a landslide model, and shows why a higher score can be worse | Machine learning | Ready |
+| 6. Test it honestly | Tries it on landslides it has never seen | Measuring accuracy | Next |
 | 7. Add NISAR | Finds the risky slopes that are moving | Satellite radar data | Planned |
 | 8. Share it | Counts the buildings below and makes a web map | Web maps | Planned |
 
