@@ -9,8 +9,8 @@ The project is being built one step at a time. Each step is a notebook that expl
 | [1. Open the landslides](step_1_open_the_landslides.ipynb) | Reads, measures and maps 3,176 landslides | Tables, filters, charts | Ready |
 | [2. Clean the data](step_2_clean_the_data.ipynb) | Adds the landslides mapped in the field and tidies the labels | Text, functions, coordinates | Ready |
 | [3. Measure the terrain](step_3_measure_the_terrain.ipynb) | Builds and tests a slope tool, then reads the slope at each landslide | Grids, testing code | Ready |
-| 4. Add stable ground | Picks places without landslides to compare with | Loops, random samples | Next |
-| 5. Train a model | Learns which slopes tend to fail | Machine learning | Planned |
+| [4. Compare with ordinary ground](step_4_compare_with_ordinary_ground.ipynb) | Finds what is special about landslide sites, and uncovers a bias in the satellite data | Loops, random samples | Ready |
+| 5. Train a model | Learns which slopes tend to fail | Machine learning | Next |
 | 6. Test it honestly | Tries it on landslides it has never seen | Measuring accuracy | Planned |
 | 7. Add NISAR | Finds the risky slopes that are moving | Satellite radar data | Planned |
 | 8. Share it | Counts the buildings below and makes a web map | Web maps | Planned |
@@ -28,7 +28,7 @@ jupyter lab
 
 ## Data
 
-Landslides: Ali P. Yunus and Jiyadh Thanveer (2024), [doi.org/10.5281/zenodo.10492992](https://doi.org/10.5281/zenodo.10492992), CC BY 4.0. The notebooks download it for you. `landslides_clean.csv` is the cleaned version made in step 2.
+Landslides: Ali P. Yunus and Jiyadh Thanveer (2024), [doi.org/10.5281/zenodo.10492992](https://doi.org/10.5281/zenodo.10492992), CC BY 4.0. The notebooks download it for you. `landslides_clean.csv` is the cleaned version made in step 2, and `training_points.csv` is the table made in step 4.
 
 Elevation: `elevation.tif` is cut from the Copernicus 30 m elevation model by `make_elevation.py`. It was produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved. The organisations in charge of the Copernicus programme by law or by delegation do not incur any liability for any use of the Copernicus WorldDEM-30.
 
