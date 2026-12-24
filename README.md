@@ -7,8 +7,8 @@ The project is being built one step at a time. Each step is a notebook that expl
 | Step | What it does | Python skills | Status |
 |---|---|---|---|
 | [1. Open the landslides](step_1_open_the_landslides.ipynb) | Reads, measures and maps 3,176 landslides | Tables, filters, charts | Ready |
-| 2. Clean the data | Adds the landslides mapped in the field and tidies the labels | Text, functions, coordinates | Next |
-| 3. Measure the terrain | Works out slope and shape from elevation data | Grids, testing code | Planned |
+| [2. Clean the data](step_2_clean_the_data.ipynb) | Adds the landslides mapped in the field and tidies the labels | Text, functions, coordinates | Ready |
+| 3. Measure the terrain | Works out slope and shape from elevation data | Grids, testing code | Next |
 | 4. Add stable ground | Picks places without landslides to compare with | Loops, random samples | Planned |
 | 5. Train a model | Learns which slopes tend to fail | Machine learning | Planned |
 | 6. Test it honestly | Tries it on landslides it has never seen | Measuring accuracy | Planned |
@@ -28,7 +28,7 @@ jupyter lab
 
 ## Data
 
-Landslides: Ali P. Yunus and Jiyadh Thanveer (2024), [doi.org/10.5281/zenodo.10492992](https://doi.org/10.5281/zenodo.10492992), CC BY 4.0. The notebooks download it for you.
+Landslides: Ali P. Yunus and Jiyadh Thanveer (2024), [doi.org/10.5281/zenodo.10492992](https://doi.org/10.5281/zenodo.10492992), CC BY 4.0. The notebooks download it for you. `landslides_clean.csv` is the cleaned version made in step 2.
 
 ## This is a study, not a warning system
 
